@@ -1,4 +1,28 @@
-| **ID** | **Date raised** | **Risk description** | **Likelihood of the risk occurring** | **Impact if the risk occurs** | **Severity**
+|# Welcome to the e-shopping wiki!
+
+## Introduction
+This is our agile project , our group is (no. 100)
+* Sooby
+* Adam
+
+## Stakeholder register
+
+## Persona
+
+
+## Resource list
+2d4yuw2q
+|Deliverables| Resource name | Amount of resources | Cost |
+|--|--|--|--|
+| Tast | Description |
+|1.0 Planning | Team member meeting | 2 hours x 50$ | 100$
+
+
+#Meeting reports
+
+#Grant chart
+[grant chart](https://ufile.io/xapsb51f)
+[grant chart 2](https://ufile.io/5egx6i0a) **ID** | **Date raised** | **Risk description** | **Likelihood of the risk occurring** | **Impact if the risk occurs** | **Severity**
 _Rating based on impact &amp; likelihood._ | **Owner**
  _Person who will manage the risk._ | **Mitigating action**
 _Actions to mitigate the risk e.g. reduce the likelihood._ | **Status** | **Useful resources** |
