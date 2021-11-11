@@ -22,7 +22,8 @@ This is our agile project , our group is (no. 100)
 
 #Grant chart
 [grant chart](https://ufile.io/xapsb51f)
-[grant chart 2](https://ufile.io/5egx6i0a) **ID** | **Date raised** | **Risk description** | **Likelihood of the risk occurring** | **Impact if the risk occurs** | **Severity**
+[grant chart 2](https://ufile.io/5egx6i0a)
+ **ID** | **Date raised** | **Risk description** | **Likelihood of the risk occurring** | **Impact if the risk occurs** | **Severity**
 _Rating based on impact &amp; likelihood._ | **Owner**
  _Person who will manage the risk._ | **Mitigating action**
 _Actions to mitigate the risk e.g. reduce the likelihood._ | **Status** | **Useful resources** |
