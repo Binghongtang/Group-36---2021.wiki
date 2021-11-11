@@ -38,3 +38,5 @@ _Actions to mitigate the risk e.g. reduce the likelihood._ | **Status** | **Usef
 Table 1: Risk register Sample
 
 Reference: Excelonist (n.d.) _PM template_. htttp://www.Excelonist.com.
+
+[User Acceptance Tests](https://ufile.io/wnocab0f)
