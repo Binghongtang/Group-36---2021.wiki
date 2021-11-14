@@ -1,9 +1,11 @@
-|# Welcome to the e-shopping wiki!
+# Welcome to the e-shopping wiki!
 
 ## Introduction
-This is our agile project , our group is (no. 100)
-* Sooby
-* Adam
+This is our agile project , our group is (no. 36)
+* Lin Yuhuan
+* Tang Binghong
+* Yu Xin
+* Pan Jingru
 
 ## Stakeholder register
 
