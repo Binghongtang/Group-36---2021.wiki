@@ -40,8 +40,7 @@ Table 1: Resource needs for our project
 | Tasks  | Description  |
 | 1.0 Planning
   1.1 Kick off meeting(task)
-  1.2 Consultation with stakeholders
- | Planning – prepare meeting Print flyers | Team members meeting (workshop)print  | 4 hours
+  1.2 Consultation with stakeholders | Planning – prepare meeting Print flyers | Team members meeting (workshop)print  | 4 hours
 1 hours | 4x30$= 120$
 1x300$=300$ |
 | 2.0 design and develop (phase)
