@@ -44,7 +44,7 @@ This is our agile project , our group is (no. 36)
 
 #Meeting reports
 
-#Grant chart
+# Grant chart
 [grant chart](https://ufile.io/xapsb51f)
 [grant chart 2](https://ufile.io/5egx6i0a)
  |**ID** | **Date raised** | **Risk description** | **Likelihood of the risk occurring** | **Impact if the risk occurs** | **Severity**
