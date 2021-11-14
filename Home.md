@@ -33,7 +33,6 @@ This is our agile project , our group is (no. 36)
 ## Resource list
 ![resource needs](https://ufile.io/hobvqgzj)
 
-#Meeting reports
 
 # Grant chart
 [Agile Gantt chart](https://ufile.io/64e0w94v)
