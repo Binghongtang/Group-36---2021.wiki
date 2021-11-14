@@ -1,4 +1,4 @@
-# Welcome to the e-shopping wiki!
+# Welcome to the group-36-repo wiki!
 
 ## Introduction
 This is our agile project , our group is (no. 36)
