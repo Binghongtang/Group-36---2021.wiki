@@ -20,6 +20,8 @@ This is our agile project , our group is (no. 36)
 ## Iteration 2
 ### Resource Needs Template
 [resource_needs](https://ufile.io/enw8toka)
+![resource needs](https://ufile.io/hobvqgzj)
+
 ### Gantt chart template
 [Agile Gantt chart](https://ufile.io/64e0w94v)
  |ID | Date raised | Risk description | Likelihood of the risk occurring | Impact if the risk occurs | Severity_Rating based on impact &amp; likelihood._ | Owner_Person who will manage the risk._ | Mitigating action_Actions to mitigate the risk e.g. reduce the likelihood._ | Status | Useful resources |
@@ -41,11 +43,7 @@ Reference: Excelonist (n.d.) _PM template_. htttp://www.Excelonist.com.
 [User Acceptance Tests](https://ufile.io/mqaya69z)
 
 
-####Resource list
-![resource needs](https://ufile.io/hobvqgzj)
 
 
-####Grant chart
-[Agile Gantt chart](https://ufile.io/64e0w94v)
 
 
