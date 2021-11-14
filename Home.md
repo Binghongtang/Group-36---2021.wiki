@@ -30,10 +30,6 @@ This is our agile project , our group is (no. 36)
 [User Acceptance Tests](https://ufile.io/mqaya69z)
 
 
-
-## Persona
-
-
 ## Resource list
 2d4yuw2q
 |Deliverables| Resource name | Amount of resources | Cost |
