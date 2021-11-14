@@ -18,11 +18,14 @@ This is our agile project , our group is (no. 36)
 [repo3](https://ufile.io/jymph5cc)
 
 ## Iteration 2
-### [resource_needs](https://ufile.io/enw8toka)
+### Resource Needs Template
+[resource_needs](https://ufile.io/enw8toka)
+### Gantt chart template
+[Agile Gantt chart](https://ufile.io/64e0w94v)
 
 
 
-## Stakeholder register
+
 
 ## Persona
 
