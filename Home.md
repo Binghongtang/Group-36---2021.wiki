@@ -38,11 +38,7 @@ Table 1: Resource needs for our project
 | **Deliverable**   | Resource name  | Amount of resource required in (hours) or (number of items)  | Cost  |
 | --- | --- | --- | --- |
 | Tasks  | Description  |
-| 1.0 Planning
-  1.1 Kick off meeting(task)
-  1.2 Consultation with stakeholders | Planning – prepare meeting Print flyers | Team members meeting (workshop)print  | 4 hours
-1 hours | 4x30$= 120$
-1x300$=300$ |
+| 1.0 Planning 1.1 Kick off meeting(task) 1.2 Consultation with stakeholders | Planning – prepare meeting Print flyers | Team members meeting (workshop)print  | 4 hours 1 hours | 4x30$= 120$ 1x300$=300$ |
 | 2.0 design and develop (phase)
   2.1 Design logo
   2.2 Design personas2.3 Design webpage interface | Design a website  | Laptop Purchase images
