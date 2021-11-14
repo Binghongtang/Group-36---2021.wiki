@@ -20,7 +20,7 @@ This is our agile project , our group is (no. 36)
 ## Iteration 2
 ### Resource Needs Template
 [resource_needs](https://ufile.io/enw8toka)
-![resource needs](https://ufile.io/hobvqgzj)
+![resource needs](https://github.com/Binghongtang/Group-36---2021/blob/e4e487d563aa8fda373d4d058f07fb231d80e978/resource%20needs.png)
 
 ### Gantt chart template
 [Agile Gantt chart](https://ufile.io/64e0w94v)
