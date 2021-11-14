@@ -8,13 +8,18 @@ This is our agile project , our group is (no. 36)
 * Pan Jingru
 
 ## Iteration 1
+###Group meeting Report template
 [Group meeting Report template](https://ufile.io/zbpoixyc)
 ### Stakeholder register
 [Stakeholder register sample](https://ufile.io/l1ky99zz)
 ### Meeting repo
-[repo](https://ufile.io/vpe1wzdk) [repo2](https://ufile.io/8u2lrx2h) [repo3](https://ufile.io/jymph5cc)
+[repo](https://ufile.io/vpe1wzdk) 
+[repo2](https://ufile.io/8u2lrx2h)
+[repo3](https://ufile.io/jymph5cc)
 
 ## Iteration 2
+### [resource_needs](https://ufile.io/enw8toka)
+
 
 
 ## Stakeholder register
